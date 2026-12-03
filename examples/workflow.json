@@ -1,0 +1,8 @@
+{
+  "tasks": [
+    {"id": "report", "tool": "concat", "depends_on": ["title"], "args": {"items": [{"from": "title"}, " complete"]}},
+    {"id": "title", "tool": "value", "args": {"value": "Workflow"}},
+    {"id": "initial", "tool": "value", "args": {"value": 20}},
+    {"id": "total", "tool": "sum", "depends_on": ["initial"], "args": {"items": [{"from": "initial"}, 22]}}
+  ]
+}
